@@ -1,0 +1,1 @@
+ALTER TABLE public.user_settings ADD COLUMN IF NOT EXISTS dashboard_layout text[] DEFAULT ARRAY['jetsi','perspectives','journaling','goals'];

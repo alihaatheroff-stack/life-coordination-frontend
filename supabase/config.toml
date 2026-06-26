@@ -1,0 +1,4 @@
+project_id = "prcuuscatsusqaewdklv"
+
+[functions.create-payment-intent]
+verify_jwt = false

@@ -1,0 +1,1 @@
+ALTER TABLE public.faq_items ADD COLUMN priority INTEGER DEFAULT NULL;
